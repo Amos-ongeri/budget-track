@@ -1,0 +1,132 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#expenses-card{
+    margin: 5px;
+    min-width: 48%;
+    min-height: 50px;
+    border-radius: 9px;
+    box-shadow: lightgray 2px 2px 10px 4px ;
+    background-color: aliceblue;
+    font-size: 15px;
+    line-height: 30px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+}
+#expenses{
+    display: flex;
+    line-height: 30px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    min-width: 30px;
+}
+p{
+    padding: 5px;
+}
+#expenses-heading{
+    font-size: 13px;
+    text-decoration-line: underline;
+    cursor: pointer;
+}
+#card-header-expense{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#add-expense{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    background-color: transparent;
+}
+#add-ico-expense{
+    font-size: 20px;
+}
+#add-form-expenses{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 10%;
+    left: 57%;
+    z-index: 100;
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    min-width: 30%;
+    padding: 5px;
+    border-radius: 7px;
+    visibility: hidden;
+    box-shadow: lightgrey 0px 0px 8px 4px;
+    font-size: 18px;
+}
+
+@media screen and (max-width: 1002px) {
+    #add-form-expenses{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 35%;
+    left: 40%;
+    z-index: 100;
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    min-width: 30%;
+    padding: 5px;
+    border-radius: 7px;
+    visibility: hidden;
+    box-shadow: lightgrey 0px 0px 8px 4px;
+    font-size: 18px;
+}
+}
+
+#add-form-expenses > h5{
+    color: black;
+}
+#expense-amount{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);
+}
+#which{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);
+}
+#date{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);}
+
+@media screen and (max-width:1002px){
+    #expenses-card{
+    display: flex;
+    flex-direction: column;
+    margin: 4px;
+    min-width: 100%;
+    border-radius: 9px;
+    box-shadow: lightgray 2px 2px 10px 4px ;
+    background-color: aliceblue;
+    font-size: 15px;
+    line-height: 30px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow: auto;
+}
+}

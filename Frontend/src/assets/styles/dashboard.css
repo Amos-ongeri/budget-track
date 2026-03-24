@@ -1,0 +1,75 @@
+:root{
+    user-select: none;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#main{
+    display: flex;
+}
+
+#dash{
+    position: relative;
+    background: aliceblue;
+    overflow: auto;
+    height: 100%;
+    width: 80%;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    margin-left: 2px;
+    overflow: auto;
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#chart{
+    display: flex;
+    margin: 4px;
+    min-width: 97%;
+    border-radius: 9px;
+    box-shadow: lightgray 2px 2px 10px 4px ;
+    background-color: aliceblue;
+    font-size: 15px;
+    line-height: 30px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    margin-right: 5px;
+}
+@media screen and (max-width:1002px){
+    #chart{
+    display: flex;
+    margin: 4px;
+    min-width: 100%;
+    border-radius: 9px;
+    box-shadow: lightgray 2px 2px 10px 4px ;
+    background-color: aliceblue;
+    font-size: 15px;
+    line-height: 30px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    margin-right: 5px;
+}
+}
+::-webkit-scrollbar{
+    width: 8px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: rgb(0, 183, 255);
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+::-webkit-scrollbar-track{
+    background-color: rgb(202, 204, 204);
+}
