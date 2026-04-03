@@ -14,7 +14,7 @@ const Navigation = ()=>{
                     dashboard    
                 </span>
             </Link>
-            <Link to='/transactions' className="link">
+            <Link to='/budgets' className="link">
                 <span id="nav-link">
                     <GrTransaction />
                     Budgets

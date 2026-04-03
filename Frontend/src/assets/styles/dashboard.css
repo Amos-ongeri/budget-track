@@ -15,20 +15,33 @@
     background: aliceblue;
     overflow: auto;
     height: 100%;
-    width: 80%;
+    width: calc(90% - 2px);
     border: 1px solid lightgray;
     border-radius: 5px;
     margin-left: 2px;
     overflow: auto;
-    padding: 5px;
     display: flex;
     flex-wrap: wrap;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
 }
 
 #chart{
-    display: flex;
-    margin: 4px;
     min-width: 97%;
+    border-radius: 9px;
+    box-shadow: lightgray 2px 2px 10px 4px ;
+    background-color: aliceblue;
+    font-size: 15px;
+    line-height: 30px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#budget-card{
+    margin: 5px;
+    min-width: 48%;
+    height: 200px;
     border-radius: 9px;
     box-shadow: lightgray 2px 2px 10px 4px ;
     background-color: aliceblue;
@@ -39,8 +52,261 @@
     overflow: auto;
     display: flex;
     flex-direction: column;
-    margin-right: 5px;
 }
+#title{
+    font-size: 13px;
+    text-decoration-line: underline;
+    cursor: pointer;
+}
+#values{
+    margin-bottom: 15px;
+    border-radius: 5px;
+    min-height: 80px;
+}
+#card-header-budget{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#add-budget{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+#add-ico-budget{
+    font-size: 20px;
+}
+
+#budget{
+    position: absolute;
+    z-index: 100;
+    background-color: rgba(54, 54, 54, 0.589);
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+}
+#expense{
+    position: absolute;
+    z-index: 100;
+    background-color: rgba(54, 54, 54, 0.589);
+    width: 100%;
+    height: 100%;
+    visibility: hidden;
+}
+#center-form{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+#form-wrapper{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: 1px solid gray;
+    height: 90%;
+    width: 30%;
+    border-radius: 5px;
+    margin: 0 auto;
+    padding: 5px;
+    background-color: azure;
+    transform: translate(-50%,-50%);
+    -webkit-transform: translate(-50%,-50%);
+    -moz-transform: translate(-50%,-50%);
+    -ms-transform: translate(-50%,-50%);
+    -o-transform: translate(-50%,-50%);
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+#cancel-button{
+    border: 1px solid gray;
+    background-color: transparent;
+    border-radius: 5px;
+    color: black;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+#cancel-button:hover{
+    background-color: rgb(255, 1, 1);
+    color: white;
+}
+#form{
+    margin-top: 50px;
+    padding: 20px;
+}
+#form input{
+    width: 100%;
+    height: 50px;
+    border: 1px solid gray;
+    margin-bottom: 10px;
+    padding-left: 5px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+#form input:focus{
+    outline: none;
+}
+#submit-form{
+    width: 100%;
+    height: 50px;
+    border: 1px solid gray;
+    cursor: pointer;
+    color: black;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-top: 30px;
+}
+#submit-form:hover{
+    background-color: #3e88f7;
+    color: white;
+}
+#budget-amount{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);
+}
+#which-budget{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);
+}
+#date{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);
+}
+#expenses-card{
+    margin: 5px;
+    min-width: 48%;
+    height: 200px;
+    border-radius: 9px;
+    box-shadow: lightgray 2px 2px 10px 4px ;
+    background-color: aliceblue;
+    font-size: 15px;
+    line-height: 30px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+}
+#expenses{
+    display: flex;
+    line-height: 30px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    min-width: 30px;
+}
+.expense-item{
+    display: flex;
+}
+p{
+    padding: 5px;
+}
+#expenses-heading{
+    font-size: 13px;
+    text-decoration-line: underline;
+    cursor: pointer;
+}
+#card-header-expense{
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#add-expense{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    background-color: transparent;
+}
+#add-ico-expense{
+    font-size: 20px;
+}
+#add-form-expenses{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 10%;
+    left: 57%;
+    z-index: 100;
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    min-width: 30%;
+    padding: 5px;
+    border-radius: 7px;
+    visibility: hidden;
+    box-shadow: lightgrey 0px 0px 8px 4px;
+    font-size: 18px;
+}
+
+@media screen and (max-width: 1002px) {
+    #add-form-expenses{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 35%;
+    left: 40%;
+    z-index: 100;
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    min-width: 30%;
+    padding: 5px;
+    border-radius: 7px;
+    visibility: hidden;
+    box-shadow: lightgrey 0px 0px 8px 4px;
+    font-size: 18px;
+}
+}
+
+#add-form-expenses > h5{
+    color: black;
+}
+#expense-amount{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);
+}
+#which{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);
+}
+#date{
+    min-height: 30px;
+    min-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px 6px rgba(0, 0, 0, 0.1);
+}
+
 @media screen and (max-width:1002px){
     #chart{
     display: flex;

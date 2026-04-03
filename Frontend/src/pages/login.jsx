@@ -12,8 +12,7 @@ const LogIn = ()=>{
                     <Link to='/registration' id='register' className='option'>register</Link>
                     <Link to='/reset-password' id='reset' className='option'>forgot password?</Link>
                 </div>
-                <button 
-                id="submit">login</button>
+                <button id="submit">login</button>
             </div>
         </div>
     )

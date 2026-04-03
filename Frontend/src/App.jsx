@@ -13,7 +13,7 @@ import BudgetList from './pages/Budgets';
 function App() {
 
   return (
-    <div id='SPS'>
+    <div id='view'>
     <TopBar/>
     <section id='content'>
       <Navigation/>
@@ -22,7 +22,7 @@ function App() {
         <Route path='' element={<LogIn />} />
         <Route path='/registration' element={<Register />} />
         <Route path='/reset-password' element={<Reset />} />
-        <Route path='/transactions' element={<BudgetList/>} />
+        <Route path='/budgets' element={<BudgetList/>} />
       </Routes>
     </section>
     </div>

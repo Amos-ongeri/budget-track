@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#parent{
+    background-color: aliceblue;
+    border-radius: 5px;
+    margin-left: 5px;
+    border: 1px solid lightgray;
+    width: calc(90% - 5px);
+    height: 100%;
+    overflow: auto;
+    display: flex;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+#table{
+    width: 100%;
+}
+td{
+    padding: 20px;
+    font-size: 20px;
+}
+.head-row{
+    border-bottom: 2px solid lightgrey;
+}
+#table-wrapper{
+    height: 100%;
+    width: 50%;
+    overflow: auto;
+    border-left: 2px solid lightgray;
+}
+#edit{
+    width: 80px;
+    height: 50px;
+    background-color: transparent;
+    padding: 8px;
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#edit:hover{
+    background-color: lightgray;
+    border-radius: 10px;
+    cursor: pointer;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+#budget-chart{
+    width: 60%;
+    height: 97%;
+    background-color: aliceblue;
+    font-size: 15px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
